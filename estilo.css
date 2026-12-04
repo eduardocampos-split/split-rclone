@@ -1,0 +1,7 @@
+:root{color-scheme:light dark;--fundo:#1b1719;--texto:#f3eeee;--fraco:#b3a8ab;--rosa:#F05983}
+body{margin:0;background:var(--fundo);color:var(--texto);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:640px;margin:0 auto;padding:56px 24px}
+h1{font-size:1.6rem;margin:0 0 8px}h2{font-size:1.1rem;margin:32px 0 8px}
+p,li{color:var(--fraco)}a{color:var(--rosa)}
+.marca{color:var(--rosa);font-weight:700;letter-spacing:.02em}
+footer{margin-top:48px;font-size:.85rem;color:var(--fraco)}
